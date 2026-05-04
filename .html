@@ -1,0 +1,196 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Top Best Foods</title>
+
+  <style>
+    * {
+      margin: 0;
+      padding: 0;
+      box-sizing: border-box;
+      font-family: 'Segoe UI', sans-serif;
+    }
+
+    body {
+      background: linear-gradient(to right, #ffecd2, #fcb69f);
+      color: #333;
+    }
+
+    header {
+      text-align: center;
+      padding: 40px 20px;
+      background: rgba(0,0,0,0.7);
+      color: white;
+    }
+
+    header h1 {
+      font-size: 2.5rem;
+    }
+
+    nav {
+      display: flex;
+      justify-content: center;
+      gap: 20px;
+      background: #ff7043;
+      padding: 10px;
+    }
+
+    nav a {
+      color: white;
+      text-decoration: none;
+      font-weight: bold;
+    }
+
+    nav a:hover {
+      text-decoration: underline;
+    }
+
+    .container {
+      padding: 30px;
+      max-width: 1000px;
+      margin: auto;
+    }
+
+    .food-grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+      gap: 20px;
+    }
+
+    .card {
+      background: white;
+      border-radius: 12px;
+      overflow: hidden;
+      box-shadow: 0 4px 10px rgba(0,0,0,0.2);
+      transition: transform 0.2s;
+    }
+
+    .card:hover {
+      transform: scale(1.05);
+    }
+
+    .card img {
+      width: 100%;
+      height: 180px;
+      object-fit: cover;
+    }
+
+    .card-content {
+      padding: 15px;
+    }
+
+    .card h2 {
+      margin-bottom: 10px;
+    }
+
+    .btn {
+      display: inline-block;
+      margin-top: 10px;
+      padding: 8px 12px;
+      background: #ff7043;
+      color: white;
+      border-radius: 5px;
+      cursor: pointer;
+    }
+
+    footer {
+      text-align: center;
+      padding: 20px;
+      background: #222;
+      color: white;
+      margin-top: 30px;
+    }
+  </style>
+</head>
+<body>
+
+<header>
+  <h1>🍽️ Top Best Foods</h1>
+  <p>Explore some of the most loved foods in the world</p>
+</header>
+
+<nav>
+  <a href="#">Home</a>
+  <a href="#foods">Foods</a>
+  <a href="#about">About</a>
+</nav>
+
+<div class="container" id="foods">
+  <div class="food-grid">
+
+    <div class="card">
+      <img src="https://source.unsplash.com/400x300/?pizza" alt="Pizza">
+      <div class="card-content">
+        <h2>Pizza</h2>
+        <p>Cheesy, crispy, and customizable.</p>
+        <div class="btn" onclick="showAlert('Pizza')">Learn More</div>
+      </div>
+    </div>
+
+    <div class="card">
+      <img src="https://source.unsplash.com/400x300/?burger" alt="Burger">
+      <div class="card-content">
+        <h2>Burger</h2>
+        <p>Juicy, filling, and iconic.</p>
+        <div class="btn" onclick="showAlert('Burger')">Learn More</div>
+      </div>
+    </div>
+
+    <div class="card">
+      <img src="https://source.unsplash.com/400x300/?sushi" alt="Sushi">
+      <div class="card-content">
+        <h2>Sushi</h2>
+        <p>Fresh and beautifully crafted.</p>
+        <div class="btn" onclick="showAlert('Sushi')">Learn More</div>
+      </div>
+    </div>
+
+    <div class="card">
+      <img src="https://source.unsplash.com/400x300/?ramen" alt="Ramen">
+      <div class="card-content">
+        <h2>Ramen</h2>
+        <p>Warm, rich, and comforting.</p>
+        <div class="btn" onclick="showAlert('Ramen')">Learn More</div>
+      </div>
+    </div>
+
+    <div class="card">
+      <img src="https://source.unsplash.com/400x300/?tacos" alt="Tacos">
+      <div class="card-content">
+        <h2>Tacos</h2>
+        <p>Flavor-packed and versatile.</p>
+        <div class="btn" onclick="showAlert('Tacos')">Learn More</div>
+      </div>
+    </div>
+
+    <div class="card">
+      <img src="https://source.unsplash.com/400x300/?pasta" alt="Pasta">
+      <div class="card-content">
+        <h2>Pasta</h2>
+        <p>Classic and comforting dishes.</p>
+        <div class="btn" onclick="showAlert('Pasta')">Learn More</div>
+      </div>
+    </div>
+
+  </div>
+</div>
+
+<div class="container" id="about">
+  <h2>About This Site</h2>
+  <p>This is a simple demo website showcasing some of the most popular foods around the world. Built with HTML, CSS, and a bit of JavaScript.</p>
+</div>
+
+<footer>
+  <p>© 2026 Top Foods | Built by You 🚀</p>
+</footer>
+
+<script>
+  function showAlert(food) {
+    alert(food + " is one of the best foods ever!");
+  }
+</script>
+
+</body>
+</html>
